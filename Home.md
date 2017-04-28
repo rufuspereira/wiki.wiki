@@ -1,4 +1,4 @@
-# ¡Bienvenidos a la wiki!
+* # ¡Bienvenidos a la wiki!
 ## Este repositorio contiene el Trabajo de Fin de Grado en Ingeniería Informática realizado  por Juan Carlos Pereira Kohatsu 
 de la Universidad Autónoma de Madrid cuya memoria se encuentra 
 
@@ -6,3 +6,6 @@ El proyecto incluye dos tipos de programas:
 1. los [[exploratorios]]
 2. los de [[explotación]]
 Dado que el objetivo
+
+***
+Hale, pajarito.

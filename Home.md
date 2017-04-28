@@ -25,7 +25,7 @@ Desde el trabajo de Gary Becker sobre crimen y castigo sabemos que los resultado
 Por lo tanto, como corolario aumentará la probabilidad de sanción al infractor y, por consiguiente, disminuirá la frecuencia de este tipo de delitos.</br>
 Cabe, incluso, ir más allá y plantearse a futuro la aplicación de la justicia maquinal mediante la cual, el infractor es incluso juzgado por un sistema informático que utiliza las herramientas desarrolladas en el campo de la inteligencia artificial para determinar su inocencia o culpabilidad, al menos como fase previa a la iniciación de un proceso legal convencional. </br>
 Este problema de clasificación de tuits presenta un claro desequilibrio de clases, ya que la constituida por los tuits sospechosos de delito de odio, son muchos menos que los neutros (V. García, 2007). Este tipo de problemas se denominan ‘la aguja en el pajar’.<br>
-***
+<br><br>
 El proyecto incluye dos tipos de programas:
 <ul>
 <li>los [[exploratorios]]</li>

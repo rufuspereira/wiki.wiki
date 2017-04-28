@@ -1,6 +1,8 @@
 <h1 align="center">
   <b>¡Bienvenidos a la wiki más odiosa de todos los tiempos!</b><br>
-  <br><br>
+  <img src="http://s.4cdn.org/image/title/105.gif">
+</p>
+  
   </h1>
 <h2>Este repositorio contiene el Trabajo de Fin de Grado en Ingeniería Informática realizado por Juan Carlos Pereira Kohatsu de la Universidad Autónoma de Madrid cuya memoria se encuentra depositada en este 
 <a href="https://github.com/rufuspereira/AlarmClock/blob/master/README.md">fichero</a></h2>

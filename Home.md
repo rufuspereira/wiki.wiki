@@ -18,14 +18,14 @@ Ciertamente, como todo lo nuevo, la explosión de los medios sociales ha tenido 
 Entre los efectos generalmente considerados como negativos, los medios sociales han hecho persistentemente ‘visibles’ algunas actitudes de ciertos grupos sociales que, hasta la fecha, solo se mostraban de una manera velada y/o esporádica. Entre ellas destacan las que se traducen en ataques a personas o colectivos en razón de su pertenencia a un determinados grupos definidos por características de nacionalidad, preferencias sexuales, raza, religión…<br/>
 Este fenómeno junto con un cambio de actitud frente a ciertas conductas o grupos sociales ha motivado que, en muchos países, surja una nueva categoría delictiva: los llamados delitos de odio que, en España han sido regulados en 2015 mediante modificación del Código Penal.<br/>
 Desde el trabajo de Gary Becker sobre crimen y castigo sabemos que los resultados que se derivan de los modelos indican que un incremento en la probabilidad de sanción o arresto, sin importar la disposición al riesgo del infractor, tiene un efecto negativo sobre la oferta de delito. Sin embargo, el efecto de un incremento de la pena es indeterminado o ambiguo sin más suposiciones y las suposiciones que se haga sobre la posición frente al riego son la clave del efecto de una mayor severidad sobre el crimen. Este es incierto para los amantes al riego, mientras para los adversos al riego, un incremento en la severidad de la pena reduce el delito.<br/> 
-De manera que los medios sociales:
-<ol>
-  <li>si somos capaces de analizar masiva y automáticamente mensajes y detectar aquellos que puedan constituir delito de odio;</li>
+<span>De manera que los medios sociales:</span>
+<ol> <li>si somos capaces de analizar masiva y automáticamente mensajes y detectar aquellos que puedan constituir delito de odio;</li>
   <li>facilitarán enormemente la identificación de los infractores de las leyes y la obtención de pruebas.</li>
  </ol>
-Por lo tanto, como corolario (Becker, 1968) aumentará la probabilidad de sanción al infractor y, por consiguiente, disminuirá la frecuencia de este tipo de delitos.</br>
+Por lo tanto, como corolario aumentará la probabilidad de sanción al infractor y, por consiguiente, disminuirá la frecuencia de este tipo de delitos.</br>
 Cabe, incluso, ir más allá y plantearse a futuro la aplicación de la justicia maquinal mediante la cual, el infractor es incluso juzgado por un sistema informático que utiliza las herramientas desarrolladas en el campo de la inteligencia artificial para determinar su inocencia o culpabilidad, al menos como fase previa a la iniciación de un proceso legal convencional. </br>
 Este problema de clasificación de tuits presenta un claro desequilibrio de clases, ya que la constituida por los tuits sospechosos de delito de odio, son muchos menos que los neutros (V. García, 2007). Este tipo de problemas se denominan ‘la aguja en el pajar’.<br>
+***
 El proyecto incluye dos tipos de programas:
 <ul>
 <li>los [[exploratorios]]</li>

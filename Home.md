@@ -6,5 +6,3 @@ El proyecto incluye dos tipos de programas:
 2. los de [[explotación]]
 Dado que el objetivo
 
-***
-Hale, pajarito.

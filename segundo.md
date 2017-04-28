@@ -1,2 +1,1 @@
-[segundo]
 Hola, pepolo

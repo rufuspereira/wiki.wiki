@@ -6,7 +6,6 @@
   <br><br>
   <img src="http://s.4cdn.org/image/title/105.gif">
 </h1>
- ¡Bienvenidos a la wiki!
 ### Este repositorio contiene el Trabajo de Fin de Grado en Ingeniería Informática realizado por Juan Carlos Pereira Kohatsu de la Universidad Autónoma de Madrid cuya memoria se encuentra depositada en este [fichero](https://github.com/rufuspereira/Projects/tree/IOT/ALarma)
 
 El proyecto incluye dos tipos de programas:
